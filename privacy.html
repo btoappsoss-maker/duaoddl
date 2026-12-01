@@ -17,9 +17,15 @@ h2:first-child{margin-top:0}
 p{margin:8px 0}
 ul{margin:8px 0;padding-left:20px}
 li{margin:5px 0}
-table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
-th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
-th{background:#f1f5f9;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;table-layout:fixed}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{background:#f1f5f9;font-weight:700;white-space:nowrap}
+.t3 td:first-child,.t3 th:first-child{width:27%}
+.t3 td:last-child,.t3 th:last-child{width:31%}
+@media (max-width:430px){
+  table{font-size:13px}
+  th,td{padding:8px}
+}
 a{color:var(--acc);text-decoration:none;word-break:break-all}
 .note{background:#eef8f3;border:1px solid #cdeadd;border-radius:12px;padding:12px 14px;font-size:14px;color:#14532d}
 .foot{color:var(--dim);font-size:13px;margin-top:24px;text-align:center}
@@ -40,7 +46,7 @@ a{color:var(--acc);text-decoration:none;word-break:break-all}
 
   <div class="card">
     <h2>1. 수집하는 개인정보 항목</h2>
-    <table>
+    <table class="t3">
       <tr><th>구분</th><th>항목</th><th>수집 주체</th></tr>
       <tr>
         <td>앱이 직접 수집하는 정보</td>
