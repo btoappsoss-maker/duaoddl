@@ -26,6 +26,8 @@ table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px;table-lay
 th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th{background:#f1f5f9;font-weight:700;white-space:nowrap}
 .t2 th:first-child,.t2 td:first-child{width:30%}
+.t3 th:first-child,.t3 td:first-child{width:24%}
+.t3 th:last-child,.t3 td:last-child{width:24%}
 a{color:var(--acc);text-decoration:none;word-break:break-all}
 .note{background:#eef8f3;border:1px solid #cdeadd;border-radius:12px;padding:12px 14px;font-size:14px;color:#14532d;margin:10px 0}
 .foot{color:var(--dim);font-size:13px;margin-top:24px;text-align:center}
@@ -52,65 +54,82 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h2>개인정보처리방침 (한국어)</h2>
     <p>본 개인정보처리방침은 <b>osscompany(오쓰컴퍼니)</b>(이하 “회사”)가 제공하는 모바일 앱 <b>가벼운 PDF 리더</b>(패키지명 com.oss.lightpdf, 이하 “앱”)에 적용됩니다.</p>
     <div class="note">
-      앱은 회원가입이 없고, 광고·분석 SDK를 사용하지 않으며, 이용자의 PDF 파일과 설정을 회사나 외부 서버로 전송하지 않습니다. 모든 기능은 이용자 기기 안에서만 동작합니다.
+      앱은 회원가입이 없고, 이용자의 PDF 파일과 앱 설정을 회사 서버로 전송하지 않습니다. PDF 열람·검색·관리 기능은 기기 안에서만 동작합니다.
+      다만 앱에 포함된 광고(Google AdMob)는 광고 제공을 위해 아래와 같이 일부 기기 정보를 수집합니다.
     </div>
 
     <h3>1. 수집하는 개인정보 항목</h3>
-    <table class="t2">
-      <tr><th>구분</th><th>내용</th></tr>
+    <table class="t3">
+      <tr><th>구분</th><th>항목</th><th>수집 주체</th></tr>
       <tr>
         <td>회사가 직접 수집하는 정보</td>
         <td>없음</td>
+        <td>—</td>
       </tr>
       <tr>
         <td>기기 내부에만 저장되는 정보</td>
-        <td>PDF 파일 목록 정보(파일명, 경로, 크기, 수정일), 즐겨찾기 및 최근 본 파일 기록, PDF 미리보기 썸네일, 앱 설정(테마, 보기 방식 등)</td>
+        <td>PDF 파일 목록 정보(파일명, 경로, 크기, 수정일), 즐겨찾기 및 최근 본 파일 기록, PDF 미리보기 썸네일, 앱 설정(테마, 보기 방식, 광고 제거 이용 만료 시각 등)</td>
+        <td>앱 (기기 저장소)</td>
       </tr>
       <tr>
-        <td>광고·분석 SDK</td>
-        <td>사용하지 않음</td>
+        <td>광고 SDK가 수집하는 정보</td>
+        <td>광고 ID, 기기 정보(모델·OS·언어), IP 주소, 대략적인 위치, 앱 사용 정보, 광고 노출·클릭 기록</td>
+        <td>Google AdMob</td>
       </tr>
       <tr>
         <td>이용자가 직접 보내는 정보</td>
         <td>‘의견 보내기’를 선택해 이메일을 보내는 경우 이메일 주소, 기기 모델, Android 버전, 앱 버전</td>
+        <td>이용자 (이메일)</td>
       </tr>
     </table>
-    <p>앱은 이름, 전화번호, 주소, 연락처, 사진, 카메라, 마이크, 위치 등의 권한을 요청하지 않습니다.</p>
+    <p>앱은 이름, 전화번호, 주소, 연락처, 사진, 카메라, 마이크, 정밀 위치 등의 권한을 요청하지 않습니다.</p>
 
     <h3>2. 기기 권한 사용 목적</h3>
     <ul>
       <li><b>저장공간 접근 권한</b>(Android 11 이상: 모든 파일 접근, Android 10 이하: 읽기/쓰기): 기기 안의 PDF 파일 검색, 목록 표시, 열람, 이름 변경, 삭제 및 미리보기 썸네일 저장에만 사용합니다.</li>
-      <li>앱은 인터넷 접근 권한을 요청하지 않으며, PDF 파일을 외부로 전송하지 않습니다.</li>
+      <li><b>인터넷 및 네트워크 상태 접근 권한</b>: 광고(Google AdMob) 로드, 광고 동의 절차 확인, 광고 성과 측정에 사용됩니다. PDF 파일 자체는 광고 목적으로 외부에 전송되지 않습니다.</li>
       <li>이용자가 앱에서 PDF를 삭제하면 해당 파일과 미리보기 썸네일을 기기에서 즉시 삭제합니다.</li>
     </ul>
 
     <h3>3. 개인정보의 이용 목적</h3>
     <ul>
       <li>기기 내 PDF 파일 검색·열람·관리 기능 제공</li>
-      <li>앱 설정(테마, 보기 방식, 최근 본 파일 등) 유지</li>
+      <li>앱 설정(테마, 보기 방식, 최근 본 파일, 광고 제거 이용 기간 등) 유지</li>
+      <li>광고 게재, 광고 성과 측정, 부정 클릭 방지, 동의 관리 및 서비스 품질 개선</li>
       <li>이용자 문의 확인 및 답변</li>
     </ul>
 
     <h3>4. 보유 및 이용 기간</h3>
     <ul>
       <li><b>기기 내 저장 정보</b>: 이용자가 앱을 삭제하거나 앱 데이터를 지울 때까지 보관되며, 앱 삭제 시 함께 삭제됩니다.</li>
+      <li><b>광고 관련 정보</b>: Google AdMob의 개인정보처리방침에 따른 기간 동안 보관됩니다.</li>
       <li><b>문의 이메일</b>: 문의 처리 완료 후 목적 달성 시 지체 없이 파기합니다. 다만 관계 법령에서 보존을 요구하는 경우 해당 기간 동안 보관합니다.</li>
     </ul>
 
     <h3>5. 제3자 제공 및 처리 위탁</h3>
-    <p>회사는 이용자의 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 앱에는 광고 SDK, 분석 도구, 소셜 로그인 등 외부 서비스 연동이 포함되어 있지 않습니다.</p>
+    <p>회사는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 앱은 광고 게재 및 동의 관리를 위해 Google LLC의 서비스를 사용하며, Google은 광고 제공·측정을 위해 아래 정보를 처리할 수 있습니다.</p>
+    <ul>
+      <li><b>제공받는 자</b>: Google LLC (Google AdMob, User Messaging Platform)</li>
+      <li><b>제공 목적</b>: 광고 게재, 맞춤형 광고 제공, 광고 성과 측정, 부정 사용 방지, 동의 관리</li>
+      <li><b>제공 항목</b>: 광고 ID, 기기 정보(모델·OS·언어), IP 주소, 대략적인 위치, 앱 사용 정보, 광고 노출·클릭 기록</li>
+      <li><b>Google 개인정보처리방침</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>Google 광고 기술 안내</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
+    </ul>
+    <p>이용자는 기기 설정에서 맞춤형 광고를 끄거나 광고 ID를 재설정·삭제할 수 있습니다. (Android: 설정 → Google → 광고)</p>
     <p>‘의견 보내기’는 이용자가 기기의 이메일 앱을 통해 직접 발송하는 방식이며, 발송하지 않을 권리가 있습니다.</p>
 
     <h3>6. 이용자의 권리와 행사 방법</h3>
     <ul>
       <li>앱을 삭제하거나 기기 설정에서 앱 데이터를 삭제하여 저장된 모든 정보를 삭제할 수 있습니다.</li>
       <li>기기 설정에서 저장공간 권한을 언제든지 철회할 수 있습니다. (권한 철회 시 PDF 검색 기능이 제한될 수 있습니다.)</li>
+      <li>기기 설정에서 맞춤형 광고를 끄거나 광고 ID를 재설정할 수 있습니다.</li>
       <li>개인정보 관련 문의는 아래 연락처로 요청할 수 있으며, 지체 없이 처리합니다.</li>
     </ul>
 
     <h3>7. 안전성 확보 조치</h3>
     <ul>
-      <li>앱이 생성하는 데이터(목록 DB, 썸네일, 설정)는 앱 전용 내부 저장소에만 보관되며 외부로 전송되지 않습니다.</li>
+      <li>앱이 생성하는 PDF 목록 DB, 썸네일, 설정은 앱 전용 내부 저장소에만 보관되며 외부로 전송되지 않습니다.</li>
+      <li>광고 SDK의 네트워크 통신은 HTTPS를 사용합니다.</li>
       <li>앱 데이터의 클라우드 백업을 사용하지 않습니다(android:allowBackup="false").</li>
     </ul>
 
@@ -139,53 +158,66 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h2>Privacy Policy (English)</h2>
     <p>This Privacy Policy applies to the mobile app <b>Light PDF Reader</b> (package name: com.oss.lightpdf, the “App”) provided by <b>osscompany</b> (the “Company”).</p>
     <div class="note">
-      The App has no account sign-up, uses no advertising or analytics SDKs, and does not send your PDF files or settings to the Company or any external server. All features work entirely on your device.
+      The App has no account sign-up and does not send your PDF files or app settings to the Company’s servers. All PDF browsing, reading, and management features work entirely on your device.
+      However, the App includes advertising (Google AdMob), which collects certain device information as described below to serve ads.
     </div>
 
     <h3>1. Information We Collect</h3>
-    <table class="t2">
-      <tr><th>Category</th><th>Details</th></tr>
-      <tr><td>Information collected by the Company</td><td>None</td></tr>
-      <tr><td>Information stored only on your device</td><td>PDF file list metadata (file name, path, size, modified date), favorites and recently opened files, PDF thumbnails, app settings (theme, view mode, etc.)</td></tr>
-      <tr><td>Advertising / analytics SDKs</td><td>None</td></tr>
-      <tr><td>Information you voluntarily send</td><td>If you choose “Send feedback” and send an email: your email address, device model, Android version, and app version</td></tr>
+    <table class="t3">
+      <tr><th>Category</th><th>Details</th><th>Collected by</th></tr>
+      <tr><td>Information collected by the Company</td><td>None</td><td>—</td></tr>
+      <tr><td>Information stored only on your device</td><td>PDF file list metadata (file name, path, size, modified date), favorites and recently opened files, PDF preview thumbnails, app settings (theme, view mode, ad-free expiry time, etc.)</td><td>App (device storage)</td></tr>
+      <tr><td>Information collected by the ads SDK</td><td>Advertising ID, device information (model, OS, language), IP address, approximate location, app usage information, ad impression and click records</td><td>Google AdMob</td></tr>
+      <tr><td>Information you voluntarily send</td><td>If you choose “Send feedback” and send an email: your email address, device model, Android version, and app version</td><td>You (email)</td></tr>
     </table>
-    <p>The App does not request permissions for contacts, photos, camera, microphone, or location.</p>
+    <p>The App does not request permissions for contacts, photos, camera, microphone, or precise location.</p>
 
     <h3>2. Permissions</h3>
     <ul>
       <li><b>Storage access</b> (All files access on Android 11+, read/write on Android 10 and below): used only to find, list, open, rename, and delete PDF files on your device and to store preview thumbnails.</li>
-      <li>The App does not request the Internet permission and does not transmit PDF files externally.</li>
+      <li><b>Internet and network state access</b>: used to load ads (Google AdMob), check ad consent status, and measure ad performance. Your PDF files are not transmitted externally for advertising purposes.</li>
       <li>When you delete a PDF in the App, the file and its preview thumbnail are immediately deleted from your device.</li>
     </ul>
 
     <h3>3. How Information Is Used</h3>
     <ul>
       <li>To provide PDF discovery, viewing, and management features on your device</li>
-      <li>To remember app settings (theme, view mode, recently opened files, etc.)</li>
+      <li>To remember app settings (theme, view mode, recently opened files, ad-free period, etc.)</li>
+      <li>To serve ads, measure ad performance, prevent invalid clicks, manage consent, and improve service quality</li>
       <li>To respond to user inquiries</li>
     </ul>
 
     <h3>4. Retention</h3>
     <ul>
       <li><b>On-device data</b>: kept until you uninstall the App or clear its data, and deleted when the App is uninstalled.</li>
+      <li><b>Advertising data</b>: retained for the period described in Google AdMob’s privacy policy.</li>
       <li><b>Inquiry emails</b>: deleted without delay once the inquiry is resolved, unless retention is required by applicable law.</li>
     </ul>
 
     <h3>5. Sharing and Third Parties</h3>
-    <p>The Company does not share or entrust your personal information to third parties. The App contains no advertising SDK, analytics tool, or external service integration.</p>
+    <p>The Company does not sell or provide your personal information to third parties. However, the App uses services provided by Google LLC for advertising and consent management, and Google may process the following information to deliver and measure ads.</p>
+    <ul>
+      <li><b>Recipient</b>: Google LLC (Google AdMob, User Messaging Platform)</li>
+      <li><b>Purpose</b>: ad serving, personalized advertising, ad performance measurement, invalid traffic prevention, consent management</li>
+      <li><b>Data</b>: advertising ID, device information (model, OS, language), IP address, approximate location, app usage information, ad impression and click records</li>
+      <li><b>Google Privacy Policy</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>How Google uses data in ads</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
+    </ul>
+    <p>You can opt out of personalized advertising or reset/delete your advertising ID in your device settings. (Android: Settings → Google → Ads)</p>
     <p>“Send feedback” opens your device’s email app so you can send the message yourself. You are free not to send it.</p>
 
     <h3>6. Your Rights</h3>
     <ul>
       <li>You can delete all stored information by uninstalling the App or clearing its data in system settings.</li>
       <li>You can revoke storage permission at any time in system settings. (PDF search may be limited without this permission.)</li>
+      <li>You can opt out of personalized ads or reset your advertising ID in system settings.</li>
       <li>You may contact us at the address below for privacy-related requests; we will respond without delay.</li>
     </ul>
 
     <h3>7. Security</h3>
     <ul>
-      <li>Data created by the App (list database, thumbnails, settings) is stored only in the App’s private internal storage and is not transmitted externally.</li>
+      <li>PDF list database, thumbnails, and settings created by the App are stored only in the App’s private internal storage and are not transmitted externally.</li>
+      <li>Network communication by the ads SDK uses HTTPS.</li>
       <li>Cloud backup of app data is disabled (android:allowBackup="false").</li>
     </ul>
 
@@ -214,53 +246,66 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h2>プライバシーポリシー（日本語）</h2>
     <p>本プライバシーポリシーは、<b>osscompany</b>（以下「当社」）が提供するモバイルアプリ <b>軽量PDFリーダー</b>（Light PDF Reader、パッケージ名: com.oss.lightpdf、以下「本アプリ」）に適用されます。</p>
     <div class="note">
-      本アプリは会員登録がなく、広告・分析SDKを使用せず、PDFファイルや設定を当社や外部サーバーへ送信しません。すべての機能は端末内でのみ動作します。
+      本アプリは会員登録がなく、利用者のPDFファイルやアプリ設定を当社のサーバーへ送信しません。PDFの閲覧・検索・管理機能はすべて端末内で動作します。
+      ただし、本アプリに含まれる広告（Google AdMob）は、広告配信のために以下のとおり一部の端末情報を収集します。
     </div>
 
     <h3>1. 収集する情報</h3>
-    <table class="t2">
-      <tr><th>区分</th><th>内容</th></tr>
-      <tr><td>当社が直接収集する情報</td><td>なし</td></tr>
-      <tr><td>端末内にのみ保存される情報</td><td>PDFファイル一覧情報（ファイル名、パス、サイズ、更新日時）、お気に入り・最近開いたファイル、PDFサムネイル、アプリ設定（テーマ、表示方法など）</td></tr>
-      <tr><td>広告・分析SDK</td><td>使用していません</td></tr>
-      <tr><td>利用者が任意で送信する情報</td><td>「フィードバックを送る」からメールを送信した場合: メールアドレス、端末モデル、Androidバージョン、アプリバージョン</td></tr>
+    <table class="t3">
+      <tr><th>区分</th><th>内容</th><th>収集主体</th></tr>
+      <tr><td>当社が直接収集する情報</td><td>なし</td><td>—</td></tr>
+      <tr><td>端末内にのみ保存される情報</td><td>PDFファイル一覧情報（ファイル名、パス、サイズ、更新日時）、お気に入り・最近開いたファイル、PDFサムネイル、アプリ設定（テーマ、表示方法、広告非表示の有効期限など）</td><td>本アプリ（端末ストレージ）</td></tr>
+      <tr><td>広告SDKが収集する情報</td><td>広告ID、端末情報（モデル・OS・言語）、IPアドレス、おおよその位置情報、アプリ利用情報、広告の表示・クリック記録</td><td>Google AdMob</td></tr>
+      <tr><td>利用者が任意で送信する情報</td><td>「フィードバックを送る」からメールを送信した場合: メールアドレス、端末モデル、Androidバージョン、アプリバージョン</td><td>利用者（メール）</td></tr>
     </table>
-    <p>本アプリは連絡先、写真、カメラ、マイク、位置情報などの権限を要求しません。</p>
+    <p>本アプリは連絡先、写真、カメラ、マイク、正確な位置情報などの権限を要求しません。</p>
 
     <h3>2. 権限の利用目的</h3>
     <ul>
       <li><b>ストレージへのアクセス権限</b>（Android 11以上: すべてのファイルへのアクセス、Android 10以下: 読み取り/書き込み）: 端末内のPDFファイルの検索、一覧表示、閲覧、名前の変更、削除、およびプレビューサムネイルの保存にのみ使用します。</li>
-      <li>本アプリはインターネット権限を要求せず、PDFファイルを外部へ送信しません。</li>
+      <li><b>インターネットおよびネットワーク状態へのアクセス権限</b>: 広告（Google AdMob）の読み込み、広告同意手続きの確認、広告効果の測定に使用されます。PDFファイル自体が広告目的で外部へ送信されることはありません。</li>
       <li>アプリ内でPDFを削除すると、そのファイルとサムネイルは端末から直ちに削除されます。</li>
     </ul>
 
     <h3>3. 利用目的</h3>
     <ul>
       <li>端末内のPDFファイルの検索・閲覧・管理機能の提供</li>
-      <li>アプリ設定（テーマ、表示方法、最近開いたファイルなど）の保持</li>
+      <li>アプリ設定（テーマ、表示方法、最近開いたファイル、広告非表示期間など）の保持</li>
+      <li>広告配信、広告効果の測定、不正クリックの防止、同意管理、サービス品質の改善</li>
       <li>利用者からのお問い合わせへの対応</li>
     </ul>
 
     <h3>4. 保有期間</h3>
     <ul>
       <li><b>端末内のデータ</b>: アプリのアンインストールまたはアプリデータの削除まで保持され、アンインストール時に削除されます。</li>
+      <li><b>広告関連情報</b>: Google AdMobのプライバシーポリシーに定める期間保持されます。</li>
       <li><b>お問い合わせメール</b>: 対応完了後、目的達成次第速やかに削除します。ただし、法令により保存が求められる場合はその期間保存します。</li>
     </ul>
 
     <h3>5. 第三者提供・委託</h3>
-    <p>当社は利用者の個人情報を第三者へ提供または処理を委託しません。本アプリには広告SDK、分析ツール、外部サービス連携は含まれていません。</p>
+    <p>当社は利用者の個人情報を第三者へ販売または提供しません。ただし、本アプリは広告配信および同意管理のために Google LLC のサービスを利用しており、Google は広告の配信・測定のために以下の情報を処理することがあります。</p>
+    <ul>
+      <li><b>提供先</b>: Google LLC（Google AdMob、User Messaging Platform）</li>
+      <li><b>目的</b>: 広告配信、パーソナライズ広告の提供、広告効果の測定、不正利用の防止、同意管理</li>
+      <li><b>項目</b>: 広告ID、端末情報（モデル・OS・言語）、IPアドレス、おおよその位置情報、アプリ利用情報、広告の表示・クリック記録</li>
+      <li><b>Google プライバシーポリシー</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>Google の広告に関するデータ利用</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
+    </ul>
+    <p>利用者は端末設定からパーソナライズ広告をオフにする、または広告IDをリセット・削除できます。（Android: 設定 → Google → 広告）</p>
     <p>「フィードバックを送る」は端末のメールアプリを開いて利用者自身が送信する方式であり、送信しないことも選択できます。</p>
 
     <h3>6. 利用者の権利</h3>
     <ul>
       <li>アプリのアンインストールまたは端末設定でのアプリデータ削除により、保存されたすべての情報を削除できます。</li>
       <li>端末設定からいつでもストレージ権限を取り消せます（権限がない場合、PDF検索機能が制限されることがあります）。</li>
+      <li>端末設定からパーソナライズ広告をオフにする、または広告IDをリセットできます。</li>
       <li>個人情報に関するお問い合わせは下記連絡先までご連絡ください。遅滞なく対応します。</li>
     </ul>
 
     <h3>7. 安全管理措置</h3>
     <ul>
-      <li>本アプリが作成するデータ（一覧DB、サムネイル、設定）はアプリ専用の内部ストレージにのみ保存され、外部へ送信されません。</li>
+      <li>本アプリが作成するPDF一覧DB、サムネイル、設定はアプリ専用の内部ストレージにのみ保存され、外部へ送信されません。</li>
+      <li>広告SDKのネットワーク通信はHTTPSを使用します。</li>
       <li>アプリデータのクラウドバックアップは無効です（android:allowBackup="false"）。</li>
     </ul>
 
