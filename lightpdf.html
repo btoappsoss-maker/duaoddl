@@ -41,7 +41,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
 <body>
 <div class="wrap">
   <h1>개인정보처리방침</h1>
-  <div class="sub">가벼운 PDF 리더 (Light PDF Reader) · 시행일 2026년 12월 17일</div>
+  <div class="sub">가벼운 PDF 리더 (Light PDF Reader) · 시행일 2026년 12월 18일</div>
 
   <div class="lang">
     <a href="#ko">한국어</a>
@@ -55,7 +55,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>본 개인정보처리방침은 <b>osscompany(오쓰컴퍼니)</b>(이하 “회사”)가 제공하는 모바일 앱 <b>가벼운 PDF 리더</b>(패키지명 com.oss.lightpdf, 이하 “앱”)에 적용됩니다.</p>
     <div class="note">
       앱은 회원가입이 없고, 이용자의 PDF 파일과 앱 설정을 회사 서버로 전송하지 않습니다. PDF 열람·검색·관리 기능은 기기 안에서만 동작합니다.
-      다만 앱에 포함된 광고(Google AdMob)는 광고 제공을 위해 아래와 같이 일부 기기 정보를 수집합니다.
+      다만 앱은 서비스 개선과 오류 분석을 위해 Google Analytics for Firebase 및 Firebase Crashlytics를 사용하며, 광고 제공을 위해 Google AdMob을 사용합니다. 각 서비스는 아래와 같이 일부 기기 정보와 이용 기록을 수집합니다.
     </div>
 
     <h3>1. 수집하는 개인정보 항목</h3>
@@ -77,6 +77,11 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
         <td>Google AdMob</td>
       </tr>
       <tr>
+        <td>분석·진단 SDK가 수집하는 정보</td>
+        <td>앱 사용 이벤트(기능 이용 기록, PDF 열기·검색·북마크 사용 여부 등), 앱 인스턴스·기기 식별자, 기기 정보(모델·OS·언어), IP 주소, 앱 버전, 오류 로그 및 진단 정보. PDF 파일 내용, 파일명, 경로, 검색어는 수집하지 않습니다.</td>
+        <td>Google Analytics for Firebase, Firebase Crashlytics</td>
+      </tr>
+      <tr>
         <td>이용자가 직접 보내는 정보</td>
         <td>‘의견 보내기’를 선택해 이메일을 보내는 경우 이메일 주소, 기기 모델, Android 버전, 앱 버전</td>
         <td>이용자 (이메일)</td>
@@ -87,7 +92,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h3>2. 기기 권한 사용 목적</h3>
     <ul>
       <li><b>저장공간 접근 권한</b>(Android 11 이상: 모든 파일 접근, Android 10 이하: 읽기/쓰기): 기기 안의 PDF 파일 검색, 목록 표시, 열람, 이름 변경, 삭제 및 미리보기 썸네일 저장에만 사용합니다.</li>
-      <li><b>인터넷 및 네트워크 상태 접근 권한</b>: 광고(Google AdMob) 로드, 광고 동의 절차 확인, 광고 성과 측정에 사용됩니다. PDF 파일 자체는 광고 목적으로 외부에 전송되지 않습니다.</li>
+      <li><b>인터넷 및 네트워크 상태 접근 권한</b>: 광고(Google AdMob) 로드, 광고 동의 절차 확인, 광고 성과 측정, 앱 이용 통계 및 오류 진단 정보 전송에 사용됩니다. PDF 파일 자체는 광고·분석 목적으로 외부에 전송되지 않습니다.</li>
       <li>이용자가 앱에서 PDF를 삭제하면 해당 파일과 미리보기 썸네일을 기기에서 즉시 삭제합니다.</li>
     </ul>
 
@@ -95,7 +100,8 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li>기기 내 PDF 파일 검색·열람·관리 기능 제공</li>
       <li>앱 설정(테마, 보기 방식, 최근 본 파일, 광고 제거 이용 기간 등) 유지</li>
-      <li>광고 게재, 광고 성과 측정, 부정 클릭 방지, 동의 관리 및 서비스 품질 개선</li>
+      <li>광고 게재, 광고 성과 측정, 부정 클릭 방지, 동의 관리</li>
+      <li>앱 이용 통계 분석, 오류 진단 및 서비스 품질 개선</li>
       <li>이용자 문의 확인 및 답변</li>
     </ul>
 
@@ -103,16 +109,18 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li><b>기기 내 저장 정보</b>: 이용자가 앱을 삭제하거나 앱 데이터를 지울 때까지 보관되며, 앱 삭제 시 함께 삭제됩니다.</li>
       <li><b>광고 관련 정보</b>: Google AdMob의 개인정보처리방침에 따른 기간 동안 보관됩니다.</li>
+      <li><b>분석·진단 정보</b>: Google Analytics for Firebase 및 Firebase Crashlytics의 보관 정책에 따른 기간 동안 보관됩니다(GA4 데이터 보관 설정에 따라 최대 14개월).</li>
       <li><b>문의 이메일</b>: 문의 처리 완료 후 목적 달성 시 지체 없이 파기합니다. 다만 관계 법령에서 보존을 요구하는 경우 해당 기간 동안 보관합니다.</li>
     </ul>
 
     <h3>5. 제3자 제공 및 처리 위탁</h3>
-    <p>회사는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 앱은 광고 게재 및 동의 관리를 위해 Google LLC의 서비스를 사용하며, Google은 광고 제공·측정을 위해 아래 정보를 처리할 수 있습니다.</p>
+    <p>회사는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 앱은 광고 게재, 동의 관리, 앱 이용 통계 분석 및 오류 진단을 위해 Google LLC의 서비스를 사용하며, Google은 아래 정보를 처리할 수 있습니다.</p>
     <ul>
-      <li><b>제공받는 자</b>: Google LLC (Google AdMob, User Messaging Platform)</li>
-      <li><b>제공 목적</b>: 광고 게재, 맞춤형 광고 제공, 광고 성과 측정, 부정 사용 방지, 동의 관리</li>
-      <li><b>제공 항목</b>: 광고 ID, 기기 정보(모델·OS·언어), IP 주소, 대략적인 위치, 앱 사용 정보, 광고 노출·클릭 기록</li>
+      <li><b>제공받는 자</b>: Google LLC (Google AdMob, User Messaging Platform, Google Analytics for Firebase, Firebase Crashlytics)</li>
+      <li><b>제공 목적</b>: 광고 게재, 맞춤형 광고 제공, 광고 성과 측정, 부정 사용 방지, 동의 관리, 앱 이용 통계 분석, 오류 진단 및 서비스 개선</li>
+      <li><b>제공 항목</b>: 광고 ID, 기기 정보(모델·OS·언어), IP 주소, 대략적인 위치, 앱 사용 정보(이용 이벤트), 광고 노출·클릭 기록, 오류 로그 및 진단 정보</li>
       <li><b>Google 개인정보처리방침</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>Firebase 개인정보 보호 안내</b>: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">https://firebase.google.com/support/privacy</a></li>
       <li><b>Google 광고 기술 안내</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
     </ul>
     <p>이용자는 기기 설정에서 맞춤형 광고를 끄거나 광고 ID를 재설정·삭제할 수 있습니다. (Android: 설정 → Google → 광고)</p>
@@ -123,13 +131,15 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
       <li>앱을 삭제하거나 기기 설정에서 앱 데이터를 삭제하여 저장된 모든 정보를 삭제할 수 있습니다.</li>
       <li>기기 설정에서 저장공간 권한을 언제든지 철회할 수 있습니다. (권한 철회 시 PDF 검색 기능이 제한될 수 있습니다.)</li>
       <li>기기 설정에서 맞춤형 광고를 끄거나 광고 ID를 재설정할 수 있습니다.</li>
+      <li>앱 설정의 ‘기타 → 분석 및 오류 보고’를 끄면 앱 이용 통계 및 오류 정보 수집을 중단할 수 있습니다.</li>
       <li>개인정보 관련 문의는 아래 연락처로 요청할 수 있으며, 지체 없이 처리합니다.</li>
     </ul>
 
     <h3>7. 안전성 확보 조치</h3>
     <ul>
       <li>앱이 생성하는 PDF 목록 DB, 썸네일, 설정은 앱 전용 내부 저장소에만 보관되며 외부로 전송되지 않습니다.</li>
-      <li>광고 SDK의 네트워크 통신은 HTTPS를 사용합니다.</li>
+      <li>PDF 파일 내용, 파일명, 경로, 검색어는 분석·진단 정보로 전송하지 않습니다.</li>
+      <li>광고·분석·진단 SDK의 네트워크 통신은 HTTPS를 사용합니다.</li>
       <li>앱 데이터의 클라우드 백업을 사용하지 않습니다(android:allowBackup="false").</li>
     </ul>
 
@@ -148,7 +158,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>본 방침의 내용이 변경되는 경우 앱 또는 본 페이지를 통해 변경 사항을 게시합니다. 중요한 변경이 있는 경우 시행일 이전에 안내합니다.</p>
 
     <h3>11. 시행일</h3>
-    <p>본 개인정보처리방침은 <b>2026년 12월 17일</b>부터 시행됩니다.</p>
+    <p>본 개인정보처리방침은 <b>2026년 12월 18일</b>부터 시행됩니다.</p>
   </div>
 
   <hr class="sep">
@@ -159,7 +169,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>This Privacy Policy applies to the mobile app <b>Light PDF Reader</b> (package name: com.oss.lightpdf, the “App”) provided by <b>osscompany</b> (the “Company”).</p>
     <div class="note">
       The App has no account sign-up and does not send your PDF files or app settings to the Company’s servers. All PDF browsing, reading, and management features work entirely on your device.
-      However, the App includes advertising (Google AdMob), which collects certain device information as described below to serve ads.
+      However, the App uses Google Analytics for Firebase and Firebase Crashlytics to understand app usage and diagnose errors, and Google AdMob to serve ads. These services collect certain device information and usage records as described below.
     </div>
 
     <h3>1. Information We Collect</h3>
@@ -168,6 +178,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
       <tr><td>Information collected by the Company</td><td>None</td><td>—</td></tr>
       <tr><td>Information stored only on your device</td><td>PDF file list metadata (file name, path, size, modified date), favorites and recently opened files, PDF preview thumbnails, app settings (theme, view mode, ad-free expiry time, etc.)</td><td>App (device storage)</td></tr>
       <tr><td>Information collected by the ads SDK</td><td>Advertising ID, device information (model, OS, language), IP address, approximate location, app usage information, ad impression and click records</td><td>Google AdMob</td></tr>
+      <tr><td>Information collected by the analytics and diagnostics SDKs</td><td>App usage events (feature usage, whether PDFs were opened, searches or bookmarks were used, etc.), app instance and device identifiers, device information (model, OS, language), IP address, app version, crash logs and diagnostics. PDF file contents, file names, paths, and search terms are not collected.</td><td>Google Analytics for Firebase, Firebase Crashlytics</td></tr>
       <tr><td>Information you voluntarily send</td><td>If you choose “Send feedback” and send an email: your email address, device model, Android version, and app version</td><td>You (email)</td></tr>
     </table>
     <p>The App does not request permissions for contacts, photos, camera, microphone, or precise location.</p>
@@ -175,7 +186,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h3>2. Permissions</h3>
     <ul>
       <li><b>Storage access</b> (All files access on Android 11+, read/write on Android 10 and below): used only to find, list, open, rename, and delete PDF files on your device and to store preview thumbnails.</li>
-      <li><b>Internet and network state access</b>: used to load ads (Google AdMob), check ad consent status, and measure ad performance. Your PDF files are not transmitted externally for advertising purposes.</li>
+      <li><b>Internet and network state access</b>: used to load ads (Google AdMob), check ad consent status, measure ad performance, and send app usage statistics and crash diagnostics. Your PDF files are not transmitted externally for advertising or analytics purposes.</li>
       <li>When you delete a PDF in the App, the file and its preview thumbnail are immediately deleted from your device.</li>
     </ul>
 
@@ -183,7 +194,8 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li>To provide PDF discovery, viewing, and management features on your device</li>
       <li>To remember app settings (theme, view mode, recently opened files, ad-free period, etc.)</li>
-      <li>To serve ads, measure ad performance, prevent invalid clicks, manage consent, and improve service quality</li>
+      <li>To serve ads, measure ad performance, prevent invalid clicks, and manage consent</li>
+      <li>To analyze app usage, diagnose errors, and improve service quality</li>
       <li>To respond to user inquiries</li>
     </ul>
 
@@ -191,16 +203,18 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li><b>On-device data</b>: kept until you uninstall the App or clear its data, and deleted when the App is uninstalled.</li>
       <li><b>Advertising data</b>: retained for the period described in Google AdMob’s privacy policy.</li>
+      <li><b>Analytics and diagnostics data</b>: retained for the period described in the Google Analytics for Firebase and Firebase Crashlytics policies (up to 14 months depending on the GA4 data retention setting).</li>
       <li><b>Inquiry emails</b>: deleted without delay once the inquiry is resolved, unless retention is required by applicable law.</li>
     </ul>
 
     <h3>5. Sharing and Third Parties</h3>
-    <p>The Company does not sell or provide your personal information to third parties. However, the App uses services provided by Google LLC for advertising and consent management, and Google may process the following information to deliver and measure ads.</p>
+    <p>The Company does not sell or provide your personal information to third parties. However, the App uses services provided by Google LLC for advertising, consent management, usage analytics, and crash diagnostics, and Google may process the following information.</p>
     <ul>
-      <li><b>Recipient</b>: Google LLC (Google AdMob, User Messaging Platform)</li>
-      <li><b>Purpose</b>: ad serving, personalized advertising, ad performance measurement, invalid traffic prevention, consent management</li>
-      <li><b>Data</b>: advertising ID, device information (model, OS, language), IP address, approximate location, app usage information, ad impression and click records</li>
+      <li><b>Recipient</b>: Google LLC (Google AdMob, User Messaging Platform, Google Analytics for Firebase, Firebase Crashlytics)</li>
+      <li><b>Purpose</b>: ad serving, personalized advertising, ad performance measurement, invalid traffic prevention, consent management, usage analytics, crash diagnostics, and service improvement</li>
+      <li><b>Data</b>: advertising ID, device information (model, OS, language), IP address, approximate location, app usage information (usage events), ad impression and click records, crash logs and diagnostics</li>
       <li><b>Google Privacy Policy</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>Firebase Privacy Information</b>: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">https://firebase.google.com/support/privacy</a></li>
       <li><b>How Google uses data in ads</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
     </ul>
     <p>You can opt out of personalized advertising or reset/delete your advertising ID in your device settings. (Android: Settings → Google → Ads)</p>
@@ -211,13 +225,15 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
       <li>You can delete all stored information by uninstalling the App or clearing its data in system settings.</li>
       <li>You can revoke storage permission at any time in system settings. (PDF search may be limited without this permission.)</li>
       <li>You can opt out of personalized ads or reset your advertising ID in system settings.</li>
+      <li>You can stop collection of app usage statistics and crash reports by turning off “Other → Analytics &amp; crash reports” in the App settings.</li>
       <li>You may contact us at the address below for privacy-related requests; we will respond without delay.</li>
     </ul>
 
     <h3>7. Security</h3>
     <ul>
       <li>PDF list database, thumbnails, and settings created by the App are stored only in the App’s private internal storage and are not transmitted externally.</li>
-      <li>Network communication by the ads SDK uses HTTPS.</li>
+      <li>PDF file contents, file names, paths, and search terms are not sent as analytics or diagnostics data.</li>
+      <li>Network communication by the ads, analytics, and diagnostics SDKs uses HTTPS.</li>
       <li>Cloud backup of app data is disabled (android:allowBackup="false").</li>
     </ul>
 
@@ -236,7 +252,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>If this policy changes, we will post the changes in the App or on this page. Material changes will be announced before the effective date.</p>
 
     <h3>11. Effective Date</h3>
-    <p>This Privacy Policy is effective as of <b>December 17, 2026</b>.</p>
+    <p>This Privacy Policy is effective as of <b>December 18, 2026</b>.</p>
   </div>
 
   <hr class="sep">
@@ -247,7 +263,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>本プライバシーポリシーは、<b>osscompany</b>（以下「当社」）が提供するモバイルアプリ <b>軽量PDFリーダー</b>（Light PDF Reader、パッケージ名: com.oss.lightpdf、以下「本アプリ」）に適用されます。</p>
     <div class="note">
       本アプリは会員登録がなく、利用者のPDFファイルやアプリ設定を当社のサーバーへ送信しません。PDFの閲覧・検索・管理機能はすべて端末内で動作します。
-      ただし、本アプリに含まれる広告（Google AdMob）は、広告配信のために以下のとおり一部の端末情報を収集します。
+      ただし、本アプリはサービス改善とエラー分析のために Google Analytics for Firebase および Firebase Crashlytics を使用し、広告配信のために Google AdMob を使用します。各サービスは以下のとおり一部の端末情報と利用記録を収集します。
     </div>
 
     <h3>1. 収集する情報</h3>
@@ -256,6 +272,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
       <tr><td>当社が直接収集する情報</td><td>なし</td><td>—</td></tr>
       <tr><td>端末内にのみ保存される情報</td><td>PDFファイル一覧情報（ファイル名、パス、サイズ、更新日時）、お気に入り・最近開いたファイル、PDFサムネイル、アプリ設定（テーマ、表示方法、広告非表示の有効期限など）</td><td>本アプリ（端末ストレージ）</td></tr>
       <tr><td>広告SDKが収集する情報</td><td>広告ID、端末情報（モデル・OS・言語）、IPアドレス、おおよその位置情報、アプリ利用情報、広告の表示・クリック記録</td><td>Google AdMob</td></tr>
+      <tr><td>分析・診断SDKが収集する情報</td><td>アプリ利用イベント（機能の利用記録、PDFを開いたか・検索やブックマークを使ったか等）、アプリインスタンス・端末識別子、端末情報（モデル・OS・言語）、IPアドレス、アプリバージョン、クラッシュログおよび診断情報。PDFファイルの内容、ファイル名、パス、検索語は収集しません。</td><td>Google Analytics for Firebase, Firebase Crashlytics</td></tr>
       <tr><td>利用者が任意で送信する情報</td><td>「フィードバックを送る」からメールを送信した場合: メールアドレス、端末モデル、Androidバージョン、アプリバージョン</td><td>利用者（メール）</td></tr>
     </table>
     <p>本アプリは連絡先、写真、カメラ、マイク、正確な位置情報などの権限を要求しません。</p>
@@ -263,7 +280,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <h3>2. 権限の利用目的</h3>
     <ul>
       <li><b>ストレージへのアクセス権限</b>（Android 11以上: すべてのファイルへのアクセス、Android 10以下: 読み取り/書き込み）: 端末内のPDFファイルの検索、一覧表示、閲覧、名前の変更、削除、およびプレビューサムネイルの保存にのみ使用します。</li>
-      <li><b>インターネットおよびネットワーク状態へのアクセス権限</b>: 広告（Google AdMob）の読み込み、広告同意手続きの確認、広告効果の測定に使用されます。PDFファイル自体が広告目的で外部へ送信されることはありません。</li>
+      <li><b>インターネットおよびネットワーク状態へのアクセス権限</b>: 広告（Google AdMob）の読み込み、広告同意手続きの確認、広告効果の測定、アプリ利用統計およびクラッシュ診断情報の送信に使用されます。PDFファイル自体が広告・分析目的で外部へ送信されることはありません。</li>
       <li>アプリ内でPDFを削除すると、そのファイルとサムネイルは端末から直ちに削除されます。</li>
     </ul>
 
@@ -271,7 +288,8 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li>端末内のPDFファイルの検索・閲覧・管理機能の提供</li>
       <li>アプリ設定（テーマ、表示方法、最近開いたファイル、広告非表示期間など）の保持</li>
-      <li>広告配信、広告効果の測定、不正クリックの防止、同意管理、サービス品質の改善</li>
+      <li>広告配信、広告効果の測定、不正クリックの防止、同意管理</li>
+      <li>アプリ利用統計の分析、エラー診断、サービス品質の改善</li>
       <li>利用者からのお問い合わせへの対応</li>
     </ul>
 
@@ -279,16 +297,18 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <ul>
       <li><b>端末内のデータ</b>: アプリのアンインストールまたはアプリデータの削除まで保持され、アンインストール時に削除されます。</li>
       <li><b>広告関連情報</b>: Google AdMobのプライバシーポリシーに定める期間保持されます。</li>
+      <li><b>分析・診断情報</b>: Google Analytics for Firebase および Firebase Crashlytics のポリシーに定める期間保持されます（GA4のデータ保持設定に応じて最大14か月）。</li>
       <li><b>お問い合わせメール</b>: 対応完了後、目的達成次第速やかに削除します。ただし、法令により保存が求められる場合はその期間保存します。</li>
     </ul>
 
     <h3>5. 第三者提供・委託</h3>
-    <p>当社は利用者の個人情報を第三者へ販売または提供しません。ただし、本アプリは広告配信および同意管理のために Google LLC のサービスを利用しており、Google は広告の配信・測定のために以下の情報を処理することがあります。</p>
+    <p>当社は利用者の個人情報を第三者へ販売または提供しません。ただし、本アプリは広告配信、同意管理、アプリ利用統計の分析およびエラー診断のために Google LLC のサービスを利用しており、Google は以下の情報を処理することがあります。</p>
     <ul>
-      <li><b>提供先</b>: Google LLC（Google AdMob、User Messaging Platform）</li>
-      <li><b>目的</b>: 広告配信、パーソナライズ広告の提供、広告効果の測定、不正利用の防止、同意管理</li>
-      <li><b>項目</b>: 広告ID、端末情報（モデル・OS・言語）、IPアドレス、おおよその位置情報、アプリ利用情報、広告の表示・クリック記録</li>
+      <li><b>提供先</b>: Google LLC（Google AdMob、User Messaging Platform、Google Analytics for Firebase、Firebase Crashlytics）</li>
+      <li><b>目的</b>: 広告配信、パーソナライズ広告の提供、広告効果の測定、不正利用の防止、同意管理、アプリ利用統計の分析、エラー診断およびサービス改善</li>
+      <li><b>項目</b>: 広告ID、端末情報（モデル・OS・言語）、IPアドレス、おおよその位置情報、アプリ利用情報（利用イベント）、広告の表示・クリック記録、クラッシュログおよび診断情報</li>
       <li><b>Google プライバシーポリシー</b>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li><b>Firebase のプライバシー情報</b>: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">https://firebase.google.com/support/privacy</a></li>
       <li><b>Google の広告に関するデータ利用</b>: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></li>
     </ul>
     <p>利用者は端末設定からパーソナライズ広告をオフにする、または広告IDをリセット・削除できます。（Android: 設定 → Google → 広告）</p>
@@ -299,13 +319,15 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
       <li>アプリのアンインストールまたは端末設定でのアプリデータ削除により、保存されたすべての情報を削除できます。</li>
       <li>端末設定からいつでもストレージ権限を取り消せます（権限がない場合、PDF検索機能が制限されることがあります）。</li>
       <li>端末設定からパーソナライズ広告をオフにする、または広告IDをリセットできます。</li>
+      <li>アプリ設定の「その他 → 分析とクラッシュレポート」をオフにすると、アプリ利用統計およびクラッシュ情報の収集を停止できます。</li>
       <li>個人情報に関するお問い合わせは下記連絡先までご連絡ください。遅滞なく対応します。</li>
     </ul>
 
     <h3>7. 安全管理措置</h3>
     <ul>
       <li>本アプリが作成するPDF一覧DB、サムネイル、設定はアプリ専用の内部ストレージにのみ保存され、外部へ送信されません。</li>
-      <li>広告SDKのネットワーク通信はHTTPSを使用します。</li>
+      <li>PDFファイルの内容、ファイル名、パス、検索語は分析・診断情報として送信しません。</li>
+      <li>広告・分析・診断SDKのネットワーク通信はHTTPSを使用します。</li>
       <li>アプリデータのクラウドバックアップは無効です（android:allowBackup="false"）。</li>
     </ul>
 
@@ -324,7 +346,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:28px 0}
     <p>本ポリシーの内容を変更する場合は、アプリまたは本ページで変更内容を掲載します。重要な変更がある場合は施行日以前に告知します。</p>
 
     <h3>11. 施行日</h3>
-    <p>本プライバシーポリシーは <b>2026年12月17日</b> から施行されます。</p>
+    <p>本プライバシーポリシーは <b>2026年12月18日</b> から施行されます。</p>
   </div>
 
   <div class="foot">
